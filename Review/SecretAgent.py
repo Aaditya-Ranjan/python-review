@@ -14,7 +14,7 @@ try:
         for word in words:
             
             enc="".join(
-                map(lambda ch:chr(ord(ch)+1),word)
+                map(lambda ch:chr(ord(ch)+2),word)
             )
             
             dict[word]=enc
